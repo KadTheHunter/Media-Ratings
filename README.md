@@ -20,7 +20,7 @@ Media Ratings is my very over-engineered website to display my ratings and revie
 
 - **Media:** Movies, TV Shows, Anime, Music, Videogames, and Books.
 - **Sorting:** Divided into tiers of S, A, B, C, D, F and Unranked, with additional sorting automatically applied based on decimal rating, weight, and watched date (where applicable).
-- **Automation:** Movies, TV Shows and Anime are automatically imported from Jellyfin, posters are automatically processed and inserted when provided, and manual categories such as Music, Videogames, and Books are automatically alphabetized in data.yml
+- **Automation:** Movies, TV Shows, Anime, Music, and Videogames are automatically imported from Jellyfin, Local Files, and Steam respectively. Posters are automatically processed and inserted when provided, and all categories are automatically alphabetized in data.yml
 - **Over-engineered:** [card.js](card.js) creates cards dynamically, arranges and sorts them by the relevant criteria, marks only images _outside_ the initial view for lazy loading, smartly collapses tiers when performing searches, supplements the review modal animation, and provides all the useful features of the site
 
 ---
