@@ -371,6 +371,8 @@ function setupSearch() {
     function checkMetadataMatch(itemData, searchTerm) {
         if (!itemData) return false;
 
+        const term = searchTerm.toLowerCase();
+
         if (itemData.watched) {
             const [year, month, day] = itemData.watched.split('-').map(Number);
             const dateObj = new Date(year, month - 1, day);
@@ -385,13 +387,19 @@ function setupSearch() {
                 String(day),
                 String(year),
             ];
-            return searchTargets.some(target => target.toLowerCase().includes(searchTerm));
-        } else if (itemData.artist) {
-            return itemData.artist.toLowerCase().includes(searchTerm);
-        } else if (itemData.series) {
-            return itemData.series.toLowerCase().includes(searchTerm);
-        } else if (itemData.tags) {
-            return itemData.tags.some(tag => tag.toLowerCase().includes(searchTerm));
+            if (searchTargets.some(target => target.toLowerCase().includes(term))) return true;
+        }
+
+        if (itemData.artist) {
+            if (itemData.artist.toLowerCase().includes(term)) return true;
+        }
+
+        if (itemData.series) {
+            if (itemData.series.toLowerCase().includes(term)) return true;
+        }
+
+        if (itemData.tags) {
+            if (itemData.tags.some(tag => tag.toLowerCase().includes(term))) return true;
         }
 
         return false;
