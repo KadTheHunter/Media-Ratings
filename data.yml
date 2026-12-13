@@ -393,8 +393,9 @@ movies:
     rating: "0"
     review: |
       TBA
-    poster: assets/images/no-poster.svg
-    tier: unranked
+    poster: assets/posters/movies/Avengers_Age_of_Ultron.webp
+    tier: b
+    watched: "2026-09-12"
 
   - title: 'Avengers: Endgame'
     rating: "0"
@@ -974,8 +975,9 @@ movies:
     rating: "0"
     review: |
       TBA
-    poster: assets/images/no-poster.svg
-    tier: unranked
+    poster: assets/posters/movies/Captain_America_Civil_War.webp
+    tier: b
+    watched: "2026-09-14"
 
   - title: 'Captain America: The First Avenger'
     rating: "0"
@@ -5385,9 +5387,9 @@ movies:
     rating: "0"
     review: |
       TBA
-    poster: assets/images/no-poster.svg
-    tier: unranked
-    watched: ''
+    poster: assets/posters/movies/SpiderMan_Brand_New_Day.webp
+    tier: a
+    watched: "2026-12-13"
 
   - title: 'Spider-Man: Far From Home'
     rating: "0"
@@ -6729,7 +6731,7 @@ tv:
     rating: "0"
     review: |
       TBA
-    poster: assets/images/no-poster.svg
+    poster: assets/posters/tv/Boardwalk_Empire.webp
     tier: a
     watched: "2026-10-26"
 
