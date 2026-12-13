@@ -1,13 +1,21 @@
 # yaml-language-server: $schema=./schema.json
 category_dates:
-  movies: "2026-09-19"
-  tv: "2026-09-19"
-  anime: "2026-06-28"
+  movies: "2026-12-13"
+  tv: "2026-12-13"
+  anime: "2026-12-13"
   music: "2026-09-19"
   videogames: "2026-09-19"
   books: "2026-08-30"
 
 movies:
+
+  - title: 84 Charing Cross Road
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: '9'
     rating: "0"
@@ -155,6 +163,14 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Adopt a Highway
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Adventures in Babysitting
     rating: "0"
@@ -451,12 +467,28 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: The Bad Seed
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: The Ballad of Buster Scruggs
     rating: "0"
     review: |
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: The Ballad of Cable Hogue
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Ballerina
     rating: "0"
@@ -514,6 +546,14 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Batman
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Batman Begins
     rating: "0"
     review: |
@@ -527,6 +567,14 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: 'Batman: Knightfall Part 1: Knightfall'
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: 'Batman: The Dark Knight Returns'
     rating: "0"
@@ -576,6 +624,14 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Beautiful Beings
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Beetlejuice
     rating: "0"
@@ -716,6 +772,14 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: The Bling Ring
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Blood Diamond
     rating: "0"
@@ -1032,6 +1096,14 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Chocolat
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: A Christmas Gift from Bob
     rating: "0"
     review: |
@@ -1293,6 +1365,14 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Daybreakers
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Dead in a Week (Or Your Money Back)
     rating: "0"
     review: |
@@ -1524,6 +1604,22 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Dracula (1931)
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
+  - title: Dracula (2025)
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Dracula's Daughter
     rating: "0"
     review: |
@@ -1538,12 +1634,28 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Drive Angry
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Driving Miss Daisy
     rating: "0"
     review: |
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Dumb Money
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Dune
     rating: "0"
@@ -1572,6 +1684,14 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: The Eagle
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Easy Virtue
     rating: "0"
@@ -1682,6 +1802,14 @@ movies:
     tier: unranked
 
   - title: Ethel & Ernest
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
+  - title: 'Evanescence: Synthesis Live'
     rating: "0"
     review: |
       TBA
@@ -1891,6 +2019,22 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Frankenstein (1931)
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
+  - title: Frankenstein (2025)
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Frankenstein Meets the Wolf Man
     rating: "0"
@@ -2452,6 +2596,14 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: House of Usher
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: How Green Was My Valley
     rating: "0"
@@ -3057,6 +3209,14 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: The Lake House
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: 'Lara Croft: Tomb Raider'
     rating: "0"
     review: |
@@ -3190,6 +3350,14 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Lock, Stock and Two Smoking Barrels
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Logan's Run
     rating: "0"
@@ -3937,6 +4105,14 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: The Nice Guys
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Night at the Museum
     rating: "0"
     review: |
@@ -4035,6 +4211,14 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: The Notebook
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Notorious
     rating: "0"
@@ -4233,6 +4417,14 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: 'Peaky Blinders: The Immortal Man'
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Penguin Highway
     rating: "0"
     review: |
@@ -4380,6 +4572,14 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Priest
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: The Princess Bride
     rating: "0"
     review: |
@@ -4422,6 +4622,14 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Pulse
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Queenpins
     rating: "0"
@@ -4472,6 +4680,14 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Re-Animator
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: RE:BORN
     rating: "0"
@@ -4747,6 +4963,14 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: The Salvation
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Sasquatch Sunset
     rating: "0"
     review: |
@@ -4816,6 +5040,22 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Serenity (2005)
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
+  - title: Serenity (2019)
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Seventh Son
     rating: "0"
@@ -4887,6 +5127,14 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: The Short History of the Long Road
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Shot Caller
     rating: "0"
     review: |
@@ -4929,6 +5177,30 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Sin City
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
+  - title: Sin City (Recut Extended)
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
+  - title: 'Sin City: A Dame to Kill For'
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: The Skin Game
     rating: "0"
     review: |
@@ -4963,6 +5235,14 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Snatch
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Snowpiercer
     rating: "0"
@@ -5012,6 +5292,14 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Spaceballs
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Spectral
     rating: "0"
@@ -5092,6 +5380,14 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: 'Spider-Man: Brand New Day'
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: 'Spider-Man: Far From Home'
     rating: "0"
@@ -5289,12 +5585,28 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Start the Revolution Without Me
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: The Station Agent
     rating: "0"
     review: |
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Still Mine
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Stopmotion
     rating: "0"
@@ -5607,6 +5919,14 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Train to Busan
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Troll Hunter
     rating: "0"
     review: |
@@ -5621,12 +5941,28 @@ movies:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Troy
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Tucker and Dale vs. Evil
     rating: "0"
     review: |
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Tuner
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Twilight
     rating: "0"
@@ -5964,6 +6300,14 @@ movies:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Winter's Bone
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: The Witches of Salem
     rating: "0"
@@ -6366,6 +6710,14 @@ tv:
     tier: a
     watched: "2026-01-09"
 
+  - title: Blindspot
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Blood Ties
     rating: "0"
     review: |
@@ -6378,7 +6730,8 @@ tv:
     review: |
       TBA
     poster: assets/images/no-poster.svg
-    tier: unranked
+    tier: a
+    watched: "2026-10-26"
 
   - title: Bodyguard (2018)
     rating: "0"
@@ -6441,6 +6794,22 @@ tv:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Carnival Row
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
+  - title: Carrie
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Catch-22
     rating: "0"
@@ -6704,12 +7073,28 @@ tv:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Evil
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Extraordinary Attorney Woo
     rating: "0"
     review: |
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Falling Skies
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Family Guy
     rating: "0"
@@ -6759,6 +7144,14 @@ tv:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: The French Revolution
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: From
     rating: "0"
@@ -6828,6 +7221,14 @@ tv:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Ghost Wars
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Ghost Whisperer
     rating: "0"
@@ -6920,6 +7321,14 @@ tv:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Hale & Pace
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Hanna
     rating: "0"
     review: |
@@ -6934,6 +7343,14 @@ tv:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Harper's Island
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: 'Harry Potter: Hogwarts Tournament of Houses'
     rating: "0"
     review: |
@@ -6947,6 +7364,14 @@ tv:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: Haven
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Hell on Wheels
     rating: "0"
@@ -7037,6 +7462,14 @@ tv:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Inventions That Changed the World (2004)
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Invincible (2021)
     rating: "2.2"
     review: |
@@ -7084,6 +7517,14 @@ tv:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: John Adams
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Justified
     rating: "0"
@@ -7564,6 +8005,22 @@ tv:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Outcast
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
+  - title: The Outer Limits
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Outer Range
     rating: "0"
     review: |
@@ -7584,6 +8041,14 @@ tv:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: The Outpost
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Ozark
     rating: "0"
@@ -7769,6 +8234,14 @@ tv:
     tier: unranked
     watched: ''
 
+  - title: Sanctuary
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: School Spirits (2023)
     rating: "0"
     review: |
@@ -7839,6 +8312,14 @@ tv:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Sherlock & Daughter
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Sherlock Holmes (1984)
     rating: "0"
     review: |
@@ -7901,6 +8382,14 @@ tv:
       TBA
     poster: assets/posters/tv/The_Sopranos.webp
     tier: a
+
+  - title: South of Hell
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Spaced
     rating: "0"
@@ -8092,6 +8581,22 @@ tv:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Stuart Fails to Save the Universe
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
+  - title: Stumptown
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Succession
     rating: "0"
     review: |
@@ -8119,6 +8624,14 @@ tv:
     poster: assets/posters/tv/Taboo_(2017).webp
     tier: s
     watched: "2026-01-15"
+
+  - title: The Take
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Taken
     rating: "0"
@@ -8150,6 +8663,14 @@ tv:
     tier: a
     watched: "2026-04-17"
 
+  - title: The Terror
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
+
   - title: Theodore Roosevelt
     rating: "0"
     review: |
@@ -8177,6 +8698,14 @@ tv:
       TBA
     poster: assets/images/no-poster.svg
     tier: unranked
+
+  - title: The Tripods
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Tulsa King
     rating: "8.9"
@@ -8273,6 +8802,14 @@ tv:
     tier: f
     watched: "2026-07-12"
     count: false
+
+  - title: VisionQuest
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: The Walking Dead
     rating: "0"
@@ -8406,6 +8943,13 @@ tv:
     poster: assets/images/no-poster.svg
     tier: unranked
 
+  - title: Zero Hour (2013)
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 anime:
 
   - title: 7Seeds
@@ -8716,6 +9260,14 @@ anime:
       TBA
     poster: assets/posters/anime/Star_Wars_Visions.webp
     tier: a
+
+  - title: 'Star Wars: Visions Presents - The Ninth Jedi'
+    rating: "0"
+    review: |
+      TBA
+    poster: assets/images/no-poster.svg
+    tier: unranked
+    watched: ''
 
   - title: Steins;Gate
     rating: "0"
